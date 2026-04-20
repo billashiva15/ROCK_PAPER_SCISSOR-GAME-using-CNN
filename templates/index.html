@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+</head>
+<body styles="text-align:center; font-family:Arial;">
+
+    <h1>Rock Paper Scissors Classifiers</h1>
+
+    <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Prediction :{{ prediction }}</h2>
+        <img src="{{ image_path }}" width="200">
+    {% endif %}
+      
+</body>
+</html>
